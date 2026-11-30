@@ -9,7 +9,9 @@
 
 Our group chose 3 indicators: population enrolled in school, household income, and neighborhood area. We then decided to order them in terms of most to least important so that they will be used when assessing the best neighborhood in the city. School enrollment was the most important indicator, followed by income, then neighborhood area – we considered these all important, but to different degrees when comparing neighborhood data.
 
-For household income, we used the aggregate household income dataset, which sums the income of all households by neighborhood in 2015 inflation-adjusted dollars. We used this dataset to gain an insight to the average household income in each of the neighborhoods in Pittsburgh.
+For household income, we used the aggregate household income dataset, which sums the income of all households by neighborhood in 2015 inflation-adjusted dollars. We used this dataset to gain an insight to the average household income in each of the neighborhoods in Pittsburgh. We then combined this with a dataset of each neighborhood's total population so that we could find a rough estimate of the average income per household, which gave us a better grasp of each area's actual wealth. Our group also looked at two other datasets: one with the enrollment rates of kindergarten through graduate school aged residents, and another with general information on each neighborhood's area and geography.
+
+These factors all contributed to our final decision; which neighborhood ranks the highest in **comfort and access** — our metric for measuring "bestness".
 
 ---
 
@@ -24,9 +26,20 @@ Following the examination of household income data, neighborhoods were ranked fr
 ###### Note: We apologize that the graph does not have an adequate width for the number of labels. The platform we used to visualize the data keeps adjustment features behind a paywall.
 
 
-These findings suggest that the total household income is relatively high in Shadyside, Squirrel Hill North, and Squirrel Hill South. A drawback to using this particular set of data was that it took total income and not mean income per household into account. This leads to the fact that more populated neighborhoods naturally have higher totals. The distinction between these two is important when talking about different neighborhoods. We used income as one of three factors to choose the best neighborhood, but not as the only factor. Since that was our group's second most important criterion, these findings support our conclusion while still giving school enrollment a larger impact on our final decision.
+These findings suggest that the total household income is relatively high in Shadyside, Squirrel Hill North, and Squirrel Hill South. A drawback to using this particular set of data was that it took total income and not mean income per household into account. This leads to the fact that more populated neighborhoods naturally have higher totals. The distinction between these two is important when talking about different neighborhoods. In order to use this dataset, we combined it with a table of neighborhood population, then used a formula column to get each neighborhood's average income per estimated four-person household. Although, of course, not every household in every neighborhood is exactly four people, but an assumption like this gets us a much closer estimation of average income than the aggregate data.
 
-\[placeholder text: AVERY\]
+<img src="https://public.flourish.studio/visualisation/31091787/thumbnail" width="100%" alt="chart visualization" />
+
+As shown here, when run through these calculations, we now find that the neighborhood with the highest average household income is, by far, the Strip District, with an average annual income of almost five hundred thousand between about 187 households. This makes the Strip District a strong contender for the best neighborhood in Pittsburgh, followed up by Allegheny West, North Shore, Point Breeze, and the Central Business District.
+We used income as one of three factors to choose the best neighborhood, but not as the only factor. Since that was our group's second most important criterion, these findings support our conclusion while still giving school enrollment a larger impact on our final decision. 
+
+As a lesser factor in our consideration of Pittsburgh's best neighborhood, we also looked at the size of each neighborhood and used this to calculate how much space was available for development. More space means more room for public facilities, housing, and other resources. More space also reduces the risk of a claustrophobic or chaotic atmosphere within the neighborhood which some residents could find uncomfortable.
+
+<img src="https://public.flourish.studio/visualisation/31094254/thumbnail" width="100%" alt="chart visualization" />
+
+The graph is sorted by size, which leaves Squirrel Hill, Brookline, Lincoln-Lemington-Belmar, Hays, and Carrick as our top five candidates in terms of physical space. 
+
+To make our final decision, we started with enrollment in school, as that was our top priority. \[add more when corey adds their part\]
 
 ---
 
