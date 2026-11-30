@@ -9,7 +9,7 @@
 
 Our group chose 3 indicators: population enrolled in school, household income, and neighborhood area. We then decided to order them in terms of most to least important so that they will be used when assessing the best neighborhood in the city. School enrollment was the most important indicator, followed by income, then neighborhood area – we considered these all important, but to different degrees when comparing neighborhood data.
 
-For household income, we used the aggregate household income dataset, which sums the income of all households by neighborhood in 2015 inflation-adjusted dollars. We used this dataset to compare how much total household income there was in each of the neighborhoods in Pittsburgh.
+For household income, we used the aggregate household income dataset, which sums the income of all households by neighborhood in 2015 inflation-adjusted dollars. We used this dataset to gain an insight to the average household income in each of the neighborhoods in Pittsburgh.
 
 ---
 
