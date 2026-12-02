@@ -3,7 +3,7 @@
 ---
 
 ### INTRO
-\[placeholder text\]
+Defining the "best neighborhood in Pittsburgh" is a murky concept. What particularly does "best" mean? To us, it meant measuring our neighborhoods in the metric of access and comfort. For our datasets, we chose the datasets of income, total neighborhood population, and enrollment, to best represent the access to resources that each neighborhood has.
 
 ### METRIC
 
@@ -17,7 +17,11 @@ These factors all contributed to our final decision; which neighborhood ranks th
 
 ### ARGUMENT
 
-\[placeholder text: COREY\]
+One feature we looked at to decide best neighborhood in Pittsburgh was the school enrollment rate by neighborhood. To utilize this dataset, we took the amount of enrolled citizens in school in each neighborhood, and divided that amount by total population. We also chose to disqualify Oakland, as that is where Pitt's campus is, and would naturally attract more students. Here is the final graph we created.
+
+<img src="https://public.flourish.studio/visualisation/31110584/thumbnail" width="100%" alt="chart visualization" />
+
+In this graph, as shown, the top 5 neighborhoods in Pittsburgh with the highest enrollment rates are Terrace Village, Bluff, Squirrel Hill, Homewood North, and the Central Business District. The most enrolled neighborhood in Pittsburgh is Terrace Village, making it a strong candidate for one of the best neighborhoods in Pittsburgh. Between the average income graph, and the enrollment percentage graph, the Central Business District appears twice, solidifying it as another strong candidate for one of the best neighborhoods.
 
 Following the examination of household income data, neighborhoods were ranked from highest to lowest aggregate household income. The top five neighborhoods by aggregate household income were Squirrel Hill South ($659,886,300), Shadyside ($605,635,700), Squirrel Hill North ($577,467,500), Brookline ($366,945,900), and Point Breeze ($314,958,500).
 
@@ -45,7 +49,7 @@ To make our final decision, we started with enrollment in school, as that was ou
 
 ### PROJECT CONCLUSIONS
 
-\[placeholder text: COREY\]
+Working on this project, I learned quite a bit about time management, as well as working with data in spreadsheets, and understanding the CSV format. In this project, I helped a fair amount with planning, and learned how to sort through a spreadsheet, as well as hosting the repository on GitHub where we stored our datasets. Something I wished I could have done better is communication, as I was often unavailable to meet with my group due to time constraints with my other courses. I am happy with our results, but we could have done better.
 
 The great thing about working on this project was learning how data can be used to make comparisons between neighborhoods and uncover trends that would otherwise go unnoticed. I found that it is important to think about what a dataset is actually measuring, for example, aggregate household income is not an indicator of the wealth of the average household. Overall I learned that data can be powerful for making comparisons, but you need to be careful about what conclusions you draw from it.
 
