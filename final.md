@@ -39,7 +39,7 @@ As a lesser factor in our consideration of Pittsburgh's best neighborhood, we al
 
 The graph is sorted by size, which leaves Squirrel Hill, Brookline, Lincoln-Lemington-Belmar, Hays, and Carrick as our top five candidates in terms of physical space. 
 
-To make our final decision, we started with enrollment in school, as that was our top priority. \[add more when corey adds their part\]
+To make our final decision, we started with enrollment in school, as that was our top priority. We took our top candidates from that category and compared how well they did in other areas. The top two neighborhoods with high enrollment percentages *and* estimated income were the Central Business District and Northern Squirrel Hill. Finally, we looked at physical space, where Squirrel Hill has almost double the amount of the Business District. Since Squirrel Hill has an enrollment rate of more than fifty percent, has nearly double the amount of space, and only makes about four thousand less in average household income than the Central Business District, we determined that Northern Squirrel Hill was our winner for Best Neighborhood in Pittsburgh.
 
 ---
 
