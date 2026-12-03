@@ -1,4 +1,4 @@
-# Group Name: The Diner +1
+# The Diner +1 -- Final Project Group 5
 
 ### Members:
 Avery Fee -- AVF50@pitt.edu
